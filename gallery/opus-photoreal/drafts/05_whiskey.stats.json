@@ -1,0 +1,9 @@
+{
+ "title": "Whiskey on the rocks",
+ "model": "Claude Opus 5.5",
+ "model_id": "claude-opus-5-5",
+ "strokes_total": 2253844,
+ "strokes_final": 1099912,
+ "samples_per_pixel": 131,
+ "minutes": 3.22
+}

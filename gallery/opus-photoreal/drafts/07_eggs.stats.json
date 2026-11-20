@@ -1,0 +1,9 @@
+{
+ "title": "Farm eggs in a stoneware bowl",
+ "model": "Claude Opus 5.5",
+ "model_id": "claude-opus-5-5",
+ "strokes_total": 2294143,
+ "strokes_final": 1053538,
+ "samples_per_pixel": 427,
+ "minutes": 1.53
+}

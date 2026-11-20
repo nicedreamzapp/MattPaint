@@ -1,0 +1,21 @@
+{
+ "png": "maze3d.png",
+ "finished": "2026-09-22T23:28:15-07:00",
+ "ops": 305102,
+ "wall_s": 4.843,
+ "ops_per_s": 62994,
+ "mouse_moves": 0,
+ "messages_sent": 259,
+ "mode": "replay",
+ "seed": 7,
+ "source_ref": null,
+ "canvas": [
+  700,
+  450
+ ],
+ "script": "maze3d.py",
+ "script_sha256": "dc07685912a40342",
+ "argv": [],
+ "page_url": "http://127.0.0.1:8797/index.html?r=1790144889",
+ "host": "Matts-MacBook-Pro.local"
+}

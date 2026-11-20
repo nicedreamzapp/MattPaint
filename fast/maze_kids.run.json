@@ -1,0 +1,21 @@
+{
+ "png": "maze_kids.png",
+ "finished": "2026-09-22T23:55:50-07:00",
+ "ops": 192768,
+ "wall_s": 4.885,
+ "ops_per_s": 39465,
+ "mouse_moves": 0,
+ "messages_sent": 271,
+ "mode": "replay",
+ "seed": 5,
+ "source_ref": null,
+ "canvas": [
+  700,
+  450
+ ],
+ "script": "maze_kids.py",
+ "script_sha256": "53b3366382cf1316",
+ "argv": [],
+ "page_url": "http://127.0.0.1:8797/index.html?r=1790146544",
+ "host": "Matts-MacBook-Pro.local"
+}

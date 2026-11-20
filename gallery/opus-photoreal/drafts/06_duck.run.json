@@ -1,0 +1,21 @@
+{
+ "png": "06_duck.png",
+ "finished": "2026-09-23T00:27:48-07:00",
+ "ops": 2376345,
+ "wall_s": 232.095,
+ "ops_per_s": 10239,
+ "mouse_moves": 0,
+ "messages_sent": 807,
+ "mode": "replay",
+ "seed": null,
+ "source_ref": null,
+ "canvas": [
+  700,
+  450
+ ],
+ "script": "ph06_duck.py",
+ "script_sha256": "834dba96306e5652",
+ "argv": [],
+ "page_url": "http://127.0.0.1:8797/index.html?r=1790148215",
+ "host": "Matts-MacBook-Pro.local"
+}

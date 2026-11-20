@@ -1,0 +1,21 @@
+{
+ "png": "billiards.png",
+ "finished": "2026-09-23T00:08:29-07:00",
+ "ops": 2274803,
+ "wall_s": 202.472,
+ "ops_per_s": 11235,
+ "mouse_moves": 0,
+ "messages_sent": 773,
+ "mode": "replay",
+ "seed": null,
+ "source_ref": null,
+ "canvas": [
+  700,
+  450
+ ],
+ "script": "billiards.py",
+ "script_sha256": "f22d0d6822231a97",
+ "argv": [],
+ "page_url": "http://127.0.0.1:8797/index.html?r=1790147101",
+ "host": "Matts-MacBook-Pro.local"
+}

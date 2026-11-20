@@ -1,0 +1,9 @@
+{
+ "title": "Morning Apple",
+ "model": "Claude Opus 5.5",
+ "model_id": "claude-opus-5-5",
+ "strokes_total": 2326847,
+ "strokes_picture": 1067413,
+ "samples_per_pixel": 209,
+ "minutes": 1.86
+}

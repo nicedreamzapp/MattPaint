@@ -1,0 +1,23 @@
+{
+ "png": "02_chess.png",
+ "finished": "2026-09-23T00:14:59-07:00",
+ "ops": 2234228,
+ "wall_s": 133.283,
+ "ops_per_s": 16763,
+ "mouse_moves": 0,
+ "messages_sent": 761,
+ "mode": "replay",
+ "seed": null,
+ "source_ref": null,
+ "canvas": [
+  700,
+  450
+ ],
+ "script": "ph02_chess.py",
+ "script_sha256": "f48f6ba4d99dbcef",
+ "argv": [
+  "128"
+ ],
+ "page_url": "http://127.0.0.1:8797/index.html?r=1790147556",
+ "host": "Matts-MacBook-Pro.local"
+}

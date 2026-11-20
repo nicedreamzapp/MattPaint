@@ -1,0 +1,21 @@
+{
+ "png": "03_espresso.png",
+ "finished": "2026-09-23T00:53:42-07:00",
+ "ops": 2292576,
+ "wall_s": 96.687,
+ "ops_per_s": 23711,
+ "mouse_moves": 0,
+ "messages_sent": 784,
+ "mode": "replay",
+ "seed": null,
+ "source_ref": null,
+ "canvas": [
+  525,
+  360
+ ],
+ "script": "ph03_espresso.py",
+ "script_sha256": "c470f71c209e71fe",
+ "argv": [],
+ "page_url": "http://127.0.0.1:8797/index.html?r=1790149921",
+ "host": "Matts-MacBook-Pro.local"
+}

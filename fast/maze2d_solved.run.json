@@ -1,0 +1,21 @@
+{
+ "png": "maze2d_solved.png",
+ "finished": "2026-09-22T23:29:49-07:00",
+ "ops": 276415,
+ "wall_s": 10.463,
+ "ops_per_s": 26418,
+ "mouse_moves": 0,
+ "messages_sent": 806,
+ "mode": "replay",
+ "seed": 22,
+ "source_ref": null,
+ "canvas": [
+  700,
+  450
+ ],
+ "script": "maze2d.py",
+ "script_sha256": "da10b17a350717b3",
+ "argv": [],
+ "page_url": "http://127.0.0.1:8797/index.html?r=1790144977",
+ "host": "Matts-MacBook-Pro.local"
+}

@@ -1,0 +1,9 @@
+{
+ "title": "Candles at night",
+ "model": "Claude Opus 5.5",
+ "model_id": "claude-opus-5-5",
+ "strokes_total": 2205003,
+ "strokes_picture": 1080581,
+ "samples_per_pixel": 252,
+ "minutes": 1.09
+}

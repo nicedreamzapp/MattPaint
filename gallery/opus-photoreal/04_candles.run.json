@@ -1,0 +1,21 @@
+{
+ "png": "04_candles.png",
+ "finished": "2026-09-23T00:54:49-07:00",
+ "ops": 2205003,
+ "wall_s": 62.007,
+ "ops_per_s": 35560,
+ "mouse_moves": 0,
+ "messages_sent": 754,
+ "mode": "replay",
+ "seed": null,
+ "source_ref": null,
+ "canvas": [
+  525,
+  360
+ ],
+ "script": "ph04_candles.py",
+ "script_sha256": "56a016a54825dca0",
+ "argv": [],
+ "page_url": "http://127.0.0.1:8797/index.html?r=1790150022",
+ "host": "Matts-MacBook-Pro.local"
+}

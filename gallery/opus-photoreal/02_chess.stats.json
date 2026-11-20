@@ -1,0 +1,9 @@
+{
+ "title": "Chess endgame at a window",
+ "model": "Claude Opus 5.5",
+ "model_id": "claude-opus-5-5",
+ "strokes_total": 2250825,
+ "strokes_picture": 1071538,
+ "samples_per_pixel": 383,
+ "minutes": 1.13
+}

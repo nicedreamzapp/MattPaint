@@ -1,0 +1,39 @@
+1
+00:00:00,250 --> 00:00:09,799
+This robot isn't from a video AI. No camera, no stock footage. Every frame was painted into my Paint app, one stroke at a time. Let me show you the crew that made it.
+
+2
+00:00:10,349 --> 00:00:17,940
+First, the writer. I type one sentence. A giant robot has knelt in a forest so long that moss grows over it. That's it.
+
+3
+00:00:18,490 --> 00:00:29,720
+Next, the set builder. That's Claude Opus, an AI. It doesn't draw a picture. It builds the whole world out of shapes, like a model kit. The armor, the trees, the ground. Here's what that looks like before any color.
+
+4
+00:00:30,270 --> 00:00:35,100
+Then it paints the props. Rust on the metal, moss on the shoulders, bark on the trees.
+
+5
+00:00:35,650 --> 00:00:45,480
+Then the lighting crew. That's Blender, free software that works out how real sunlight bounces through mist and off metal. That's why it looks real. Nobody painted those shadows. The light made them.
+
+6
+00:00:46,030 --> 00:00:56,900
+Then my painter, MattPaint. It takes each frame and paints it, line by line, like a printer. Almost six hundred thousand strokes for one picture. A hundred and twenty pictures for ten seconds.
+
+7
+00:00:57,450 --> 00:01:06,280
+Then the composer. Song Forge, my music maker, wrote the score. And the voice you're hearing right now? That's a copy of my voice, made on my own computer.
+
+8
+00:01:06,829 --> 00:01:09,540
+And the editor, Story Forge, puts it all together.
+
+9
+00:01:10,090 --> 00:01:19,600
+The first try took four and a half hours and looked like a pile of blocks. Now it's seven minutes. I looked for anyone else painting movies this way. I couldn't find one.
+
+10
+00:01:20,150 --> 00:01:26,260
+Everything runs on my laptop except the set builder. It's all free on GitHub. Now watch the robot wake up.

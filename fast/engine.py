@@ -11,7 +11,12 @@ Counts every movement so the run can report movements per second.
 import asyncio, json, time, subprocess, tempfile, urllib.request, os, sys, re
 import websockets
 
-BRAVE = "/Applications/Brave Browser.app/Contents/MacOS/Brave Browser"
+# 2026-10-05: the paint window ran as a second, logged-out Brave. macOS treats every Brave the same,
+# so Matt's Dock click landed in the blank one and Moonstone's dock got tangled with it. Paint in
+# Chrome for Testing instead, a separate app with its own Dock icon; Brave only if it is missing.
+_CFT = os.path.expanduser("~/Library/Caches/ms-playwright/chromium-1243/chrome-mac-arm64/"
+                          "Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing")
+BRAVE = _CFT if os.path.exists(_CFT) else "/Applications/Brave Browser.app/Contents/MacOS/Brave Browser"
 
 TOOL_KEYS = {'pencil': 'p', 'brush': 'b', 'eraser': 'e', 'fill': 'g', 'text': 't', 'picker': 'i', 'select': 's'}
 

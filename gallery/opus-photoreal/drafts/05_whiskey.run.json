@@ -1,0 +1,21 @@
+{
+ "png": "05_whiskey.png",
+ "finished": "2026-09-23T00:31:02-07:00",
+ "ops": 2253844,
+ "wall_s": 181.696,
+ "ops_per_s": 12405,
+ "mouse_moves": 0,
+ "messages_sent": 820,
+ "mode": "replay",
+ "seed": null,
+ "source_ref": null,
+ "canvas": [
+  700,
+  450
+ ],
+ "script": "ph05_whiskey.py",
+ "script_sha256": "ad760eaeb9e7d935",
+ "argv": [],
+ "page_url": "http://127.0.0.1:8797/index.html?r=1790148469",
+ "host": "Matts-MacBook-Pro.local"
+}

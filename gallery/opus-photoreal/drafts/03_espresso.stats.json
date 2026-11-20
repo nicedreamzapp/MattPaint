@@ -1,0 +1,9 @@
+{
+ "title": "Morning espresso",
+ "model": "Claude Opus 5.5",
+ "model_id": "claude-opus-5-5",
+ "strokes_total": 2292576,
+ "strokes_picture": 1042290,
+ "samples_per_pixel": 508,
+ "minutes": 1.67
+}

@@ -1,0 +1,21 @@
+{
+ "png": "08_watch.png",
+ "finished": "2026-09-23T00:45:13-07:00",
+ "ops": 2137983,
+ "wall_s": 69.581,
+ "ops_per_s": 30726,
+ "mouse_moves": 0,
+ "messages_sent": 778,
+ "mode": "replay",
+ "seed": null,
+ "source_ref": null,
+ "canvas": [
+  700,
+  450
+ ],
+ "script": "ph08_watch.py",
+ "script_sha256": "67f2caa6e2e94248",
+ "argv": [],
+ "page_url": "http://127.0.0.1:8797/index.html?r=1790149440",
+ "host": "Matts-MacBook-Pro.local"
+}
